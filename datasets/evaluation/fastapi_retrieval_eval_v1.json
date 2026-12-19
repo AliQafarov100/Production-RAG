@@ -1,0 +1,654 @@
+{
+  "dataset_name": "FastAPI Documentation Retrieval Evaluation",
+  "dataset_version": "1.0.0",
+  "language": "en",
+  "source": "Official FastAPI documentation",
+  "source_root": "https://fastapi.tiangolo.com/",
+  "judgment_level": "document",
+  "judgment_status": "provisional_page_level_seed",
+  "notes": [
+    "This is a starter evaluation set with 36 hand-authored queries.",
+    "Relevant-document judgments are page-level seed labels and must be checked against the exact corpus and chunking output before being treated as ground truth.",
+    "Map document_id values to actual indexed chunk IDs after ingestion. Do not invent chunk IDs.",
+    "For rigorous evaluation, pool top results from dense, sparse, and hybrid retrieval, then manually judge candidate chunks to reduce incomplete relevance judgments.",
+    "Keep this dataset version fixed when comparing retrieval experiments."
+  ],
+  "documents": [
+    {
+      "document_id": "first_steps",
+      "title": "First Steps",
+      "url": "https://fastapi.tiangolo.com/tutorial/first-steps/"
+    },
+    {
+      "document_id": "path_params",
+      "title": "Path Parameters",
+      "url": "https://fastapi.tiangolo.com/tutorial/path-params/"
+    },
+    {
+      "document_id": "query_params",
+      "title": "Query Parameters",
+      "url": "https://fastapi.tiangolo.com/tutorial/query-params/"
+    },
+    {
+      "document_id": "query_validation",
+      "title": "Query Parameters and String Validations",
+      "url": "https://fastapi.tiangolo.com/tutorial/query-params-str-validations/"
+    },
+    {
+      "document_id": "request_body",
+      "title": "Request Body",
+      "url": "https://fastapi.tiangolo.com/tutorial/body/"
+    },
+    {
+      "document_id": "body_multiple",
+      "title": "Body - Multiple Parameters",
+      "url": "https://fastapi.tiangolo.com/tutorial/body-multiple-params/"
+    },
+    {
+      "document_id": "response_model",
+      "title": "Response Model",
+      "url": "https://fastapi.tiangolo.com/tutorial/response-model/"
+    },
+    {
+      "document_id": "dependencies",
+      "title": "Dependencies",
+      "url": "https://fastapi.tiangolo.com/tutorial/dependencies/"
+    },
+    {
+      "document_id": "dependency_reference",
+      "title": "Dependencies Reference",
+      "url": "https://fastapi.tiangolo.com/reference/dependencies/"
+    },
+    {
+      "document_id": "security",
+      "title": "Security",
+      "url": "https://fastapi.tiangolo.com/tutorial/security/"
+    },
+    {
+      "document_id": "oauth2_jwt",
+      "title": "OAuth2 with Password and Bearer with JWT",
+      "url": "https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/"
+    },
+    {
+      "document_id": "middleware",
+      "title": "Middleware",
+      "url": "https://fastapi.tiangolo.com/tutorial/middleware/"
+    },
+    {
+      "document_id": "cors",
+      "title": "CORS",
+      "url": "https://fastapi.tiangolo.com/tutorial/cors/"
+    },
+    {
+      "document_id": "background_tasks",
+      "title": "Background Tasks",
+      "url": "https://fastapi.tiangolo.com/tutorial/background-tasks/"
+    },
+    {
+      "document_id": "testing",
+      "title": "Testing",
+      "url": "https://fastapi.tiangolo.com/tutorial/testing/"
+    },
+    {
+      "document_id": "handling_errors",
+      "title": "Handling Errors",
+      "url": "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+    },
+    {
+      "document_id": "lifespan",
+      "title": "Lifespan Events",
+      "url": "https://fastapi.tiangolo.com/advanced/events/"
+    },
+    {
+      "document_id": "advanced_middleware",
+      "title": "Advanced Middleware",
+      "url": "https://fastapi.tiangolo.com/advanced/middleware/"
+    },
+    {
+      "document_id": "forms_files",
+      "title": "Request Forms and Files",
+      "url": "https://fastapi.tiangolo.com/tutorial/request-forms-and-files/"
+    },
+    {
+      "document_id": "request_files",
+      "title": "Request Files",
+      "url": "https://fastapi.tiangolo.com/tutorial/request-files/"
+    },
+    {
+      "document_id": "request_forms",
+      "title": "Form Data",
+      "url": "https://fastapi.tiangolo.com/tutorial/request-forms/"
+    },
+    {
+      "document_id": "response_status",
+      "title": "Response Status Code",
+      "url": "https://fastapi.tiangolo.com/tutorial/response-status-code/"
+    },
+    {
+      "document_id": "bigger_apps",
+      "title": "Bigger Applications - Multiple Files",
+      "url": "https://fastapi.tiangolo.com/tutorial/bigger-applications/"
+    },
+    {
+      "document_id": "async",
+      "title": "Concurrency and async / await",
+      "url": "https://fastapi.tiangolo.com/async/"
+    },
+    {
+      "document_id": "metadata",
+      "title": "Metadata and Docs URLs",
+      "url": "https://fastapi.tiangolo.com/tutorial/metadata/"
+    },
+    {
+      "document_id": "openapi",
+      "title": "Extending OpenAPI",
+      "url": "https://fastapi.tiangolo.com/how-to/extending-openapi/"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "q001",
+      "query": "How do I create a minimal FastAPI application and define a GET endpoint?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "first_steps",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q002",
+      "query": "How does FastAPI determine which HTTP method and path operation should handle an incoming request?",
+      "category": "conceptual",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "first_steps",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q003",
+      "query": "How do I declare a path parameter and make FastAPI validate it as an integer?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "path_params",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q004",
+      "query": "How are path parameters different from query parameters in FastAPI?",
+      "category": "comparison",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "path_params",
+          "relevance": 2
+        },
+        {
+          "document_id": "query_params",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q005",
+      "query": "How can I add optional pagination parameters such as skip and limit to an endpoint?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "query_params",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q006",
+      "query": "How do I restrict a query string's length and validate its value?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "query_validation",
+          "relevance": 3
+        },
+        {
+          "document_id": "query_params",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q007",
+      "query": "How do I define a JSON request body using a Pydantic model?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "request_body",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q008",
+      "query": "Can a FastAPI endpoint accept path parameters, query parameters, and a Pydantic request body at the same time?",
+      "category": "edge_case",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "body_multiple",
+          "relevance": 3
+        },
+        {
+          "document_id": "request_body",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q009",
+      "query": "What does response_model do, and how does it affect validation and filtering of returned data?",
+      "category": "conceptual",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "response_model",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q010",
+      "query": "How can I prevent sensitive fields, such as a password, from appearing in an API response?",
+      "category": "troubleshooting",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "response_model",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q011",
+      "query": "What is dependency injection in FastAPI, and what problems is it designed to solve?",
+      "category": "conceptual",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "dependencies",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q012",
+      "query": "How can I reuse a database connection or shared logic across multiple path operations using Depends?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "dependencies",
+          "relevance": 3
+        },
+        {
+          "document_id": "dependency_reference",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q013",
+      "query": "How does FastAPI resolve nested dependencies and cache a dependency within a request?",
+      "category": "conceptual",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "dependencies",
+          "relevance": 3
+        },
+        {
+          "document_id": "dependency_reference",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q014",
+      "query": "When should I use Security instead of Depends, and how do OAuth2 scopes fit in?",
+      "category": "comparison",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "dependency_reference",
+          "relevance": 3
+        },
+        {
+          "document_id": "security",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q015",
+      "query": "How can I implement OAuth2 password authentication with JWT bearer tokens in FastAPI?",
+      "category": "implementation",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "oauth2_jwt",
+          "relevance": 3
+        },
+        {
+          "document_id": "security",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q016",
+      "query": "How does HTTP middleware process a request and response, and where should I add custom headers?",
+      "category": "conceptual",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "middleware",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q017",
+      "query": "How do I configure CORS so a browser frontend hosted on another origin can call my FastAPI API?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "cors",
+          "relevance": 3
+        },
+        {
+          "document_id": "middleware",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q018",
+      "query": "What is the difference between ordinary FastAPI middleware and adding a lower-level ASGI middleware?",
+      "category": "comparison",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "advanced_middleware",
+          "relevance": 3
+        },
+        {
+          "document_id": "middleware",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q019",
+      "query": "How can I run a task after returning a response without making the client wait for it?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "background_tasks",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q020",
+      "query": "When are FastAPI BackgroundTasks appropriate, and when should I use a separate task queue instead?",
+      "category": "design",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "background_tasks",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q021",
+      "query": "How do I test a FastAPI endpoint with pytest and TestClient?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "testing",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q022",
+      "query": "How can I override a dependency during a test?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "testing",
+          "relevance": 3
+        },
+        {
+          "document_id": "dependencies",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q023",
+      "query": "How do I return an HTTP error with a custom status code and detail from an endpoint?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "handling_errors",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q024",
+      "query": "How can I register a custom exception handler in FastAPI?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "handling_errors",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q025",
+      "query": "What is the recommended way to initialize and clean up shared resources when a FastAPI application starts and shuts down?",
+      "category": "design",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "lifespan",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q026",
+      "query": "How can I create a database connection pool or shared HTTP client once and reuse it across requests?",
+      "category": "implementation",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "lifespan",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q027",
+      "query": "How do I organize a larger FastAPI application across multiple Python files using APIRouter?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "bigger_apps",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q028",
+      "query": "When should I use async def versus def for a FastAPI path operation?",
+      "category": "conceptual",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "async",
+          "relevance": 3
+        },
+        {
+          "document_id": "first_steps",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q029",
+      "query": "How do I accept both uploaded files and form fields in the same endpoint?",
+      "category": "implementation",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "forms_files",
+          "relevance": 3
+        },
+        {
+          "document_id": "request_files",
+          "relevance": 2
+        },
+        {
+          "document_id": "request_forms",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q030",
+      "query": "Why can't I normally combine JSON Body fields with multipart File and Form fields in one request?",
+      "category": "edge_case",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "forms_files",
+          "relevance": 3
+        },
+        {
+          "document_id": "request_body",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q031",
+      "query": "How do I upload a file using UploadFile, and how is that different from receiving it as bytes?",
+      "category": "comparison",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "request_files",
+          "relevance": 3
+        },
+        {
+          "document_id": "forms_files",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q032",
+      "query": "How do I set the HTTP status code returned by a path operation?",
+      "category": "implementation",
+      "difficulty": "easy",
+      "relevant_documents": [
+        {
+          "document_id": "response_status",
+          "relevance": 3
+        }
+      ]
+    },
+    {
+      "query_id": "q033",
+      "query": "How can I customize the title, version, description, and documentation URLs of my FastAPI application?",
+      "category": "configuration",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "metadata",
+          "relevance": 3
+        },
+        {
+          "document_id": "first_steps",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q034",
+      "query": "How can I customize or extend the generated OpenAPI schema?",
+      "category": "implementation",
+      "difficulty": "hard",
+      "relevant_documents": [
+        {
+          "document_id": "openapi",
+          "relevance": 3
+        },
+        {
+          "document_id": "metadata",
+          "relevance": 1
+        }
+      ]
+    },
+    {
+      "query_id": "q035",
+      "query": "A query parameter is declared as str | None but is still required. What determines whether FastAPI treats it as optional?",
+      "category": "troubleshooting",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "query_validation",
+          "relevance": 3
+        },
+        {
+          "document_id": "query_params",
+          "relevance": 2
+        }
+      ]
+    },
+    {
+      "query_id": "q036",
+      "query": "An endpoint returns fields that should be hidden from clients. Which FastAPI feature can validate and filter the response?",
+      "category": "troubleshooting",
+      "difficulty": "medium",
+      "relevant_documents": [
+        {
+          "document_id": "response_model",
+          "relevance": 3
+        }
+      ]
+    }
+  ]
+}
